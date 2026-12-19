@@ -1,5 +1,6 @@
 contractor
 io.elementary.appcenter
+io.elementary.calendar
 io.elementary.code
 io.elementary.mail
 io.elementary.monitor
@@ -9,7 +10,6 @@ io.elementary.shortcut-overlay
 io.elementary.sideload
 io.elementary.tasks
 io.elementary.terminal
-maya-calendar
 pantheon-files
 pantheon-photos
 pantheon-shell

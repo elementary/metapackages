@@ -1,4 +1,4 @@
-elementary-meta (1.585) UNRELEASED; urgency=medium
+elementary-meta (1.586) UNRELEASED; urgency=medium
 
   [ Cody Garver ]
   * Refreshed dependencies
@@ -973,8 +973,11 @@ elementary-meta (1.585) UNRELEASED; urgency=medium
   * Refreshed dependencies
   * Added gnome-disk-utility to live
   * Removed gparted from live
+  * Refreshed dependencies
+  * Added io.elementary.calendar to pantheon-recommends
+  * Removed maya-calendar from pantheon-recommends
 
- -- root <root@604d41e7ecf9>  Sun, 22 Nov 2026 00:55:17 +0000
+ -- root <root@e8bb6fcda27f>  Sat, 19 Dec 2026 16:59:46 +0000
 
 elementary-meta (1.458) bionic; urgency=low
 
