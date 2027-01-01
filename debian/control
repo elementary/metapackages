@@ -3,7 +3,7 @@ Section: metapackages
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Standards-Version: 3.9.5
-Build-Depends: debhelper (>= 7.0.8), germinate (>= 1.18)
+Build-Depends: debhelper-compat (= 13), germinate (>= 1.18)
 
 Package: elementary-minimal
 Architecture: amd64 arm64
